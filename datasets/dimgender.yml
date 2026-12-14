@@ -3,7 +3,7 @@ object_type: dataset
 label: dimgender
 description: "Gender lookup table: gender key and gender name."
 connection_id: Connection - Internet Sales
-table: dimgender
+sql: select * from as_adventure.${VERIFY_DB}
 
 columns:
   - name: genderkey
