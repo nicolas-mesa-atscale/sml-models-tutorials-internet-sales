@@ -8,6 +8,7 @@ description: >-
   purchasing, manufacturing, and human resources, making it a popular choice for
   learning, demos, and testing SQL Server features, data modeling, and analytics
   scenarios.
+  
 dimensions:
   - Color Dimension
   - Size Dimension
