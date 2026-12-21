@@ -7,7 +7,7 @@ description: >-
   company. It models real-world business processes like product design, sales,
   purchasing, manufacturing, and human resources, making it a popular choice for
   learning, demos, and testing SQL Server features, data modeling, and analytics
-  scenarios. (Test deploy).
+  scenarios.
 dimensions:
   - Color Dimension
   - Size Dimension
