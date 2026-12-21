@@ -1,0 +1,4 @@
+unique_name: AutofixQuad
+object_type: metric_calc
+label: AutofixQuad
+expression: "[Measures].[AutofixDouble] * 2"

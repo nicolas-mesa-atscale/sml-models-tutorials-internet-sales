@@ -1,0 +1,4 @@
+unique_name: AutofixDouble
+object_type: metric_calc
+label: AutofixDouble
+expression: "[Measures].[Minimum Order Date] * 2"
