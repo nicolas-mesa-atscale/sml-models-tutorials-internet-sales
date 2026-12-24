@@ -14,7 +14,7 @@ dimensions:
   - Style Dimension
   - Weight
 drillthroughs:
-  - unique_name: Customer Details
+  - unique_name: Customer Detai
     attributes:
       - name: State
         dimension: Geography Dimension
